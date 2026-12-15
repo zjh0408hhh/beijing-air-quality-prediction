@@ -1,0 +1,14 @@
+.venv/
+.运行状态/
+**/__pycache__/
+*.py[cod]
+*.tmp
+*.log
+数据/
+分析结果/
+复现实验*/
+**/训练进度.json
+**/训练日志.txt
+**/运行日志.txt
+Thumbs.db
+.DS_Store
